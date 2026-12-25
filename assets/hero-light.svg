@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="124" viewBox="0 0 860 124">
+  <rect x="0.5" y="0.5" width="859" height="123" rx="10" fill="#ffffff" stroke="#e2e4e8"/>
+  <text x="30" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-1.0" fill="#111317">DialDisp</text>
+  <text x="830" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1" fill="#878d99">OPEN HARDWARE · C++</text>
+  <text x="830" y="60" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#5a606b">ESP32-C3 · BLE HID</text>
+  <line x1="30" y1="76" x2="830" y2="76" stroke="#eff0f3" stroke-width="1"/>
+  <text x="30" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#5a606b">Wireless 3D-printed rotary desk controller &amp; ambient display</text>
+  <text x="830" y="101" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#878d99">2.01" IPS · 24× WS2812B · EC11 · USB-C</text>
+</svg>
